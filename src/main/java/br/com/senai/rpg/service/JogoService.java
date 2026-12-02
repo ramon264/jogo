@@ -73,10 +73,9 @@ public class JogoService {
         int dano = jogo.getMonstro().getAtaque();
         if (defendendo) dano = Math.max(1, dano / 2);
         dano = Math.max(0, dano - p.getDefesa());
-        p.receberDano(dano*2);
+        p.receberDano(dano);
         jogo.adicionarHistorico("Goblin causou " + dano + " de dano em " + p.getNome() + ".");
-        double aleatorio = Math.random();
-        if (!p.estaVivo() || aleatorio > 0.5) {
+        if (!p.estaVivo()) {
             jogo.encerrar("derrota");
             jogo.adicionarHistorico("Você foi derrotado. Fim de jogo!");
         }

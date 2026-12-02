@@ -14,7 +14,7 @@ public class Personagem {
 
     public void receberDano(int dano) { vida = Math.max(0, vida - Math.max(0, dano)); }
     public void curar(int quantidade) { vida = Math.min(vidaMaxima, vida + Math.max(0, quantidade)); }
-    public boolean estaVivo() { return vida > 0; }
+    public boolean estaVivo() {return vida > 0 ; }
 
     // Pontos de extensão para os desafios
     public void adicionarExperiencia(int quantidade) { experiencia += Math.max(0, quantidade); }
