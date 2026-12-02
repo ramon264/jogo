@@ -30,6 +30,9 @@ public class JogoService {
             jogo.encerrar("vitória");
             jogo.adicionarHistorico("Você venceu! O Goblin foi derrotado.");
             // DESAFIO: conceder XP e moedas ao vencer.
+        jogo.getPersonagem().adicionarExperiencia(
+                jogo.getMonstro().getExperienciaRecompensa()
+        );
             return;
         }
         turnoDoMonstro(jogo, false);

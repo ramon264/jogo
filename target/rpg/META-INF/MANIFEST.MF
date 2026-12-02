@@ -1,5 +1,5 @@
 Manifest-Version: 1.0
 Created-By: IntelliJ IDEA
-Built-By: jwehmke
-Build-Jdk: 21.0.13
+Built-By: warlley_rocha
+Build-Jdk: Oracle OpenJDK 26
 
